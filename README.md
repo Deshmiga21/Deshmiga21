@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Deshmiga</h1>
+<h1 align="center">✦ Hi 👋, I'm Desh</h1>
 <h3 align="center">A passionate Developer | Student | Open Source Enthusiast</h3>
 
 <p align="center">
@@ -8,12 +8,12 @@
 ---
 
 ### 🚀 About Me
-<h3 align="center">Information Systems Undergraduate | Aspiring Developer | Open Source Enthusiast</h3>
+- 🎓 I'm an Information Systems undergraduate
 - 💻 I love building small interactive projects — games, simulators, and web tools
 - 🌱 Currently exploring **Three.js**, **JavaScript**, and interactive UI/UX
 - 👯 Looking to collaborate on fun frontend & open-source projects
 - ⚡ Fun fact: I built a 3D solar system in the browser!
-- 📫 How to reach me: **your-email@example.com**
+- 📫 How to reach me: **deshuworkspace09@gmail.com**
 
 ---
 
@@ -29,23 +29,23 @@
 
 | Project | Description | Tech |
 |---|---|---|
-| 🌍 [planet-motion-simulator](https://github.com/Deshmiga21/planet-motion-simulator) | Interactive 3D Solar System simulation with realistic orbital dynamics | HTML, Three.js |
-| 🎨 [ColorMate](https://github.com/Deshmiga21/ColorMate) | A handy tool for working with and picking colors | JavaScript |
-| ❌⭕ [Tic-Tac-Toe-Game](https://github.com/Deshmiga21/Tic-Tac-Toe-Game) | Classic Tic Tac Toe with score tracking & player colors | HTML, CSS, JS |
-| 🚦 [Traffic-Management-System](https://github.com/Deshmiga21/Traffic-Management-System) | A system project focused on managing traffic flow | CSS |
-| 🍔 [Hungry-Me](https://github.com/Deshmiga21/Hungry-Me) | A food-related web project | CSS |
+| 🌍 [planet-motion-simulator](https://github.com/Desh-Workspace/planet-motion-simulator) | Interactive 3D Solar System simulation with realistic orbital dynamics | HTML, Three.js |
+| 🎨 [ColorMate](https://github.com/Desh-Workspace/ColorMate) | A handy tool for working with and picking colors | JavaScript |
+| ❌⭕ [Tic-Tac-Toe-Game](https://github.com/Desh-Workspace/Tic-Tac-Toe-Game) | Classic Tic Tac Toe with score tracking & player colors | HTML, CSS, JS |
+| 🚦 [Traffic-Management-System](https://github.com/Desh-Workspace/Traffic-Management-System) | A system project focused on managing traffic flow | CSS |
+| 🍔 [Hungry-Me](https://github.com/Desh-Workspace/Hungry-Me) | A food-related web project | CSS |
 
 ---
 
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Deshmiga21&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Deshmiga21&layout=compact&theme=tokyonight&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Desh-Workspace&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Desh-Workspace&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Deshmiga21&theme=tokyonight&hide_border=true" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Desh-Workspace&theme=tokyonight&hide_border=true" />
 </p>
 
 ---
@@ -56,7 +56,7 @@
   <a href="https://www.linkedin.com/in/your-linkedin" target="_blank">
     <img src="https://skillicons.dev/icons?i=linkedin" />
   </a>
-  <a href="mailto:your-email@example.com" target="_blank">
+  <a href="mailto:deshuworkspace09@gmail.com" target="_blank">
     <img src="https://skillicons.dev/icons?i=gmail" />
   </a>
   <a href="https://your-portfolio-site.com" target="_blank">
@@ -67,5 +67,5 @@
 ---
 
 <p align="center">
-  ⭐️ From <a href="https://github.com/Deshmiga21">Deshmiga21</a> — Thanks for visiting my profile!
+  ⭐️ From <a href="https://github.com/Desh-Workspace">Desh-Workspace</a> — Thanks for visiting my profile!
 </p>
