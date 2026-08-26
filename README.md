@@ -8,7 +8,7 @@
 ---
 
 ### 🚀 About Me
-- 🎓 I'm currently studying / learning software development
+<h3 align="center">Information Systems Undergraduate | Aspiring Developer | Open Source Enthusiast</h3>
 - 💻 I love building small interactive projects — games, simulators, and web tools
 - 🌱 Currently exploring **Three.js**, **JavaScript**, and interactive UI/UX
 - 👯 Looking to collaborate on fun frontend & open-source projects
